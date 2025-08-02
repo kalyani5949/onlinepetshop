@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buffy Pets Navigation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="logo">
+      <img src="images/logo.gif" alt="Buffy Pets logo">
+    </div>
+    <div class="logo-text">
+      <img src="images/logotext.gif" alt="Buffy Pets logo text">
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+      <span class="search-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="gray" viewBox="0 0 24 24">
+          <path d="M10,2A8,8 0 0,1 18,10C18,12.21 17.21,14.21 15.83,15.66L21.59,21.41L20.17,22.83L14.41,17.07C12.96,18.21 11.05,19 9,19A8,8 0 0,1 1,11A8,8 0 0,1 9,3A8,8 0 0,1 10,2M10,5A5,5 0 0,0 5,10A5,5 0 0,0 10,15A5,5 0 0,0 15,10A5,5 0 0,0 10,5Z" />
+        </svg>
+      </span>
+    </div>
+
+    <div class="icons">
+      <i class="fa-solid fa-location-dot"></i>
+      <i class="fa-solid fa-user"></i>
+      <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="nav-bar">
+    <a href="#">Home</a>
+
+    <!-- Dogs -->
+    <div class="nav-item">
+      <a href="#">Dogs ▼</a>
+      <div class="dropdown-menu dog-menu">
+        <div class="dropdown-column">
+          <h4>Food</h4>
+          <a href="#">Dry Food</a>
+          <a href="#">Wet Food</a>
+          <a href="#">Prescribed Food</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Treats</h4>
+          <a href="#">Biscuit</a>
+          <a href="#">Dental Treats</a>
+          <a href="#">Calcium chew</a>
+          <a href="#">Chicken Treat</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Clothing</h4>
+          <a href="#">Coat</a>
+          <a href="#">Jacket</a>
+          <a href="#">T shirt</a>
+          <a href="#">Shirt</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Groom</h4>
+          <a href="#">Shampoos</a>
+          <a href="#">Wipes</a>
+          <a href="#">Grooming Tool</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cats -->
+    <div class="nav-item">
+      <a href="#">Cats ▼</a>
+      <div class="dropdown-menu cat-menu">
+        <div class="dropdown-column">
+          <h4>Food</h4>
+          <a href="#">Dry Food</a>
+          <a href="#">Wet Food</a>
+          <a href="#">Prescribed Food</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Treats</h4>
+          <a href="#">Biscuit</a>
+          <a href="#">Dental Treats</a>
+          <a href="#">Calcium chew</a>
+          <a href="#">Chicken Treat</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Toys</h4>
+          <a href="#">Cat nip</a>
+          <a href="#">Interactive Toys</a>
+          <a href="#">Teaser and Wonds</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Groom</h4>
+          <a href="#">Shampoos</a>
+          <a href="#">Wipes</a>
+          <a href="#">Grooming Tool</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Small Pets -->
+    <div class="nav-item">
+      <a href="#">Small Pets ▼</a>
+      <div class="dropdown-menu smallpet-menu">
+        <div class="dropdown-column">
+          <h4>Food</h4>
+          <a href="#">Pellets and Hay</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Small Pet Health</h4>
+          <a href="#">Supplements</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Birds -->
+    <div class="nav-item">
+      <a href="#">Birds ▼</a>
+      <div class="dropdown-menu bird-menu">
+        <div class="dropdown-column">
+          <h4>Food</h4>
+          <a href="#">Seed Mix</a>
+        </div>
+        <div class="dropdown-column">
+          <h4>Bird Health</h4>
+          <a href="#">Supplements</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grooming -->
+    <div class="nav-item">
+      <a href="#">Grooming ▼</a>
+      <div class="dropdown-menu grooming-menu">
+        <div class="dropdown-column">
+          <h4>Grooming</h4>
+          <a href="#">Shampoo and Conditioner</a>
+          <a href="#">Skin and Coat Care</a>
+          <a href="#">Wipes</a>
+          <a href="#">Grooming Tools</a>
+          <a href="#">Perfumes</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vets -->
+    <div class="nav-item">
+      <a href="#">Vets ▼</a>
+      <div class="dropdown-menu vets-menu">
+        <div class="vets-item">
+          <span class="vets-text">Vet Consultation</span>
+          <img src="images/vetconsult.png" alt="Consultation Icon">
+        </div>
+        <div class="vets-item">
+          <span class="vets-text">Vet Service</span>
+          <img src="images/vetservice.png" alt="Service Icon">
+        </div>
+        <div class="vets-item">
+          <span class="vets-text">E Pharmacy</span>
+          <img src="images/vetpharm.png" alt="Pharmacy Icon">
+        </div>
+      </div>
+    </div>
+
+    <a href="#">Contact Us</a>
+  </nav>
+
+
+<section class="promo-section">
+  <div class="promo-banner">
+    <img src="images/banner.jpg" alt="Banner">
+    <div class="discount-text">50% OFF</div>
+  </div>
+</section>
+
+<section class="card-catogories">
+  <div class="categories">
+   <a href="dog.html" class="category-link">
+  <div class="category">
+    <img src="images/catog-dog.jpg" alt="Dog" />
+    <p>Dog</p>
+  </div>
+</a>
+   <a href="cat.html" class="category-link">
+  <div class="category">
+    <img src="images/catog-cat.jpg" alt="Cat" />
+    <p>Cat</p>
+  </div>
+</a>
+   <a href="bird.html" class="category-link">
+  <div class="category">
+    <img src="images/catog-bird.jpg" alt="Bird" />
+    <p>Bird</p>
+  </div>
+</a>
+    <div class="category"><img src="images/catog-rabbit.jpg" alt="Rabbit"/><p>Rabbit</p></div>
+    <div class="category"><img src="images/catog-vets.jpg" alt="Vets"/><p>Vets</p></div>
+    <div class="category"><img src="images/catog-groom.jpg" alt="Groom"/><p>Groom</p></div>
+  </div>
+
+  <h2 class="section-title">Complete Care for Your Dog</h2>
+
+   <div class="container">
+    <!-- Dog Food -->
+    <div class="card">
+      <div class="discount">20 % OFF</div>
+      <img src="images/dog-food.jpg" alt="Dog Food">
+      <div class="label">Dog Food</div>
+    </div>
+
+    <!-- Dog Treat -->
+    <div class="card">
+      <div class="discount">40 % OFF</div>
+      <img src="images/dog-treat.jpg" alt="Dog Treat">
+      <div class="label">Dog Treat</div>
+    </div>
+
+    <!-- Dog Toy -->
+    <div class="card">
+      <div class="discount">30 % OFF</div>
+      <img src="images/dog-toy.jpg" alt="Dog Toy">
+      <div class="label">Dog Toy</div>
+    </div>
+
+    <!-- Shampoo -->
+    <div class="card">
+      <div class="discount">10 % OFF</div>
+      <img src="images/dog-shampoo.jpg" alt="Shampoo">
+      <div class="label">Shampoo</div>
+    </div>
+  </div>
+
+
+ <h2 class="section-title">Toys, Treats, Feline Favorites</h2>
+
+  <div class="container">
+    <!-- Dog Food -->
+    <div class="card">
+      <div class="discount">20 % OFF</div>
+      <img src="images/cat-food.jpg" alt="Cat Food">
+      <div class="label">Dog Food</div>
+    </div>
+
+    <!-- Dog Treat -->
+    <div class="card">
+      <div class="discount">20 % OFF</div>
+      <img src="images/cat-treat.jpg" alt="Cat Treat">
+      <div class="label">Dog Treat</div>
+    </div>
+
+    <!-- Dog Toy -->
+    <div class="card">
+      <div class="discount">20 % OFF</div>
+      <img src="images/cat-toy.jpg" alt="Cat Toy">
+      <div class="label">Dog Toy</div>
+    </div>
+
+    <!-- Shampoo -->
+    <div class="card">
+      <div class="discount">20 % OFF</div>
+      <img src="images/cat-shampoo.jpg" alt="Shampoo">
+      <div class="label">Shampoo</div>
+    </div>
+  </div>
+
+
+
+   <h2 class="section-title">Shop Our Top-Selling Favorites</h2>
+
+     <div class="container2">
+    <div class="card2">
+      <img src="images/card2-toy.jpg" alt="Pet Toy">
+      <div class="rating">⭐ 4.5</div>
+      <h3>Pet Toy</h3>
+      <p class="price">Rs . 850</p>
+      <button>Add To Cart</button>
+    </div>
+    
+    <div class="card2">
+      <img src="images/card2-hoodie.jpg" alt="Dog Hoodie">
+      <div class="rating">⭐ 4.0</div>
+      <h3>Dog Hoodie</h3>
+      <p class="price">Rs . 1000</p>
+      <button>Add To Cart</button>
+    </div>
+    
+    <div class="card2">
+      <img src="images/card2-sofa.jpg" alt="Pet Sofa">
+      <div class="rating">⭐ 4.5</div>
+      <h3>Pet Sofa</h3>
+      <p class="price">Rs . 900</p>
+      <button>Add To Cart</button>
+    </div>
+     <div class="card2">
+      <img src="images/card2-sherwood.jpg" alt="Sherwood">
+      <div class="rating">⭐ 4.5</div>
+      <h3>Pet Toy</h3>
+      <p class="price">Rs . 850</p>
+      <button>Add To Cart</button>
+    </div>
+    
+    <div class="card2">
+      <img src="images/card2-groom.jpg" alt="Groom kit">
+      <div class="rating">⭐ 4.0</div>
+      <h3>Dog Hoodie</h3>
+      <p class="price">Rs . 1000</p>
+      <button>Add To Cart</button>
+    </div>
+    
+    <div class="card2">
+      <img src="images/card2-leash.jpg" alt="Dog leash">
+      <div class="rating">⭐ 4.5</div>
+      <h3>Pet Sofa</h3>
+      <p class="price">Rs . 900</p>
+      <button>Add To Cart</button>
+    </div>
+  </div>
+
+
+
+<div class="banner">
+  <img src="images/vaccinebanner.gif" alt="Dog" class="dog-img left">
+  <h1>Free Vaccination For New Born Pets</h1>
+  <img src="images/vaccinebanner.gif" alt="Dog" class="dog-img right">
+</div>
+
+<h2 class="section-title">Want to add New Member To Your Family?</h2>
+
+
+
+
+ 
+ <div class="main-container">
+
+    <!-- Toggle Button -->
+    <input type="checkbox" id="toggle" hidden />
+    <div class="toggle-wrapper">
+      <label class="toggle-label" for="toggle">
+        <span class="slider-bg"></span>
+        <span class="toggle-text dog">Dog</span>
+        <span class="toggle-text cat">Cat</span>
+      </label>
+    </div>
+
+ 
+    <div class="card-container dogs">
+     
+      <div class="card3">
+        <img src="images/1mnthlab.jpg" alt="Labrador">
+        <h3>1 Month Labrador<br> Dog</h3>
+        <p class="price">Rs. 16,000</p>
+        <button>Adopt Me</button>
+      </div>
+     
+      <div class="card3">
+        <img src="images/1mnthlabbrown.jpg" alt="Brown Labrador">
+        <h3>1 Month Labrador Brown And White Dog</h3>
+        <p class="price">Rs. 19,000</p>
+        <button>Adopt Me</button>
+      </div>
+   
+      <div class="card3">
+        <img src="images/3mnthpug.jpg" alt="Pug">
+        <h3>3 Month Pug <br>Dog</h3>
+        <p class="price">Rs. 18,000</p>
+        <button>Adopt Me</button>
+      </div>
+       <div class="card3">
+        <img src="images/pomdog2yrs.jpg" alt="Labrador">
+        <h3>Pomeranian Girl Full White Dog 2years </h3>
+        <p class="price">Rs. 16,000</p>
+        <button>Adopt Me</button>
+      </div>
+      
+      <div class="card3">
+        <img src="images/zidzoo.jpg" alt="Brown Labrador">
+        <h3>Brown Zidzoo 3month<br> DPG</h3>
+        <p class="price">Rs. 19,000</p>
+        <button>Adopt Me</button>
+      </div>
+     
+      <div class="card3">
+        <img src="images/pommale.jpg" alt="Pug">
+        <h3>Pomeranian Boy Full Black & White Dog</h3>
+        <p class="price">Rs. 18,000</p>
+        <button>Adopt Me</button>
+      </div>
+    </div>
+
+   
+    <div class="card-container cats">
+     
+      <div class="card3">
+        <img src="" alt="Persian Cat">
+        <h3>2 Month Persian Cat</h3>
+        <p class="price">Rs. 14,000</p>
+        <button>Adopt Me</button>
+      </div>
+     
+      <div class="card3">
+        <img src="" alt="Siamese Cat">
+        <h3>3 Month Siamese Cat</h3>
+        <p class="price">Rs. 15,000</p>
+        <button>Adopt Me</button>
+      </div>
+     
+      <div class="card3">
+        <img src="" alt="British Cat">
+        <h3>1.5 Month British Shorthair Cat</h3>
+        <p class="price">Rs. 17,000</p>
+        <button>Adopt Me</button>
+      </div>
+       <div class="card3">
+        <img src="" alt="Persian Cat">
+        <h3>2 Month Persian Cat</h3>
+        <p class="price">Rs. 14,000</p>
+        <button>Adopt Me</button>
+      </div>
+     
+      <div class="card3">
+        <img src="" alt="Siamese Cat">
+        <h3>3 Month Siamese Cat</h3>
+        <p class="price">Rs. 15,000</p>
+        <button>Adopt Me</button>
+      </div>
+     
+      <div class="card3">
+        <img src="" alt="British Cat">
+        <h3>1.5 Month British Shorthair Cat</h3>
+        <p class="price">Rs. 17,000</p>
+        <button>Adopt Me</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="reviews-section">
+    <div class="header">
+      <div class="left-header">
+        <div class="title">
+          <span class="google-logo">Google</span>
+          <span class="reviews-text">Reviews</span>
+        </div>
+        <div class="rating-stars">
+          <span class="rating-score">4.8</span>
+          <span class="stars">★★★★★</span>
+        </div>
+      </div>
+      <div class="right-header">
+        <button class="review-button">Review Us On Google</button>
+      </div>
+    </div>
+
+    <div class="reviews">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Its Very Good</p><br><br>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEPzhNzXrkP18FVMaFmUhLxzB8AVlTyLlMQ&s" alt="Salima" class="avatar">
+        <div class="name">Salima</div>
+        <div class="time">1 Day Ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">The Range Of Pet Product Are Incredible</p><br>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEPzhNzXrkP18FVMaFmUhLxzB8AVlTyLlMQ&s" alt="John" class="avatar">
+        <div class="name">John</div>
+        <div class="time">4 Day Ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">I Had Amazing Experience with Buffy Pets</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEPzhNzXrkP18FVMaFmUhLxzB8AVlTyLlMQ&s" alt="John" class="avatar">
+        <div class="name">John</div>
+        <div class="time">4 Day Ago</div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Reasonable Price And Good Products</p><br>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEPzhNzXrkP18FVMaFmUhLxzB8AVlTyLlMQ&s" alt="John" class="avatar">
+        <div class="name">John</div>
+        <div class="time">4 Day Ago</div>
+      </div>
+    </div>
+  </div>
+  
+
+
+   <h2 class="section-title">Health Tips by Experts</h2>
+
+  <div class="container-health">
+  <div class="card4" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9VboBUnFWsFTmgoGn3HH2H1YC7fg2Kru2kQ&s');">
+    <div class="overlay-text">
+      <h3>Understanding<br>Castration<br>In Pets</h3>
+    </div>
+    <img class="right-image" src="images/castration.jpg" alt="Cute puppy" />
+    <p class="caption">Understanding Castration In Pets</p>
+  </div>
+
+  <div class="card4" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9VboBUnFWsFTmgoGn3HH2H1YC7fg2Kru2kQ&s');">
+    <div class="overlay-text">
+      <h3>Multivitamins<br>For<br>Pets</h3>
+    </div>
+    <img class="right-image" src="images/multivitamin.jpg" alt="Small dog" />
+    <p class="caption">Multivitamins For Pets</p>
+  </div>
+</div>
+
+<div class="button-container">
+  <button class="view-more">View More</button>
+</div>
+
+
+
+
+   
+   <h2 class="section-title">Explore Our Communities</h2>
+
+
+
+<div class="container-community">
+
+  
+  <div class="card5">
+    <div class="card5-content">
+      <img src="images/logotext.gif" alt="Buffy Pets Logo" class="buffypets" />
+      <div class="card5-text">
+        <p>Building Information & Communication Of Pet Parents & animal Lovers Passionate …</p>
+      </div>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </div>
+
+ 
+  <div class="card5">
+    <div class="card5-content">
+      <img src="images/communityimg.jpg" alt="Families Beagle Logo" class="beagle-logo" />
+      <div class="card5-text">
+        <p>Family Beagan is your safe haven for all pet information, discussion and content …</p>
+      </div>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </div>
+</div>
+
+
+
+  <div class="faq-container">
+    <h2>FAQs</h2>
+
+    <p><span class="faq-question">1. Can I find all the pet supplies I need at Buffy Pet Shop near me?</span><br />
+      <span class="faq-answer">Yes, just search with a pet shop near me to locate Buffy and look for your preferred pet products. We offer a complete range of pet supplies, including pet food, pet toys, pet beds, pet accessories, and pet grooming supplies.</span></p>
+    
+    <p><span class="faq-question">2. What services are available at the Buffy pet store near me?</span><br />
+      <span class="faq-answer">Buffy pet stores provide expert vet consultations, professional pet grooming, access to our pet pharmacy, and personalized advice on pet care, pet products, and nutrition for your furry friends.</span></p>
+  
+    <p><span class="faq-question">3. How can I ensure I’m buying the best pet food online at Buffy Pets?</span><br />
+      <span class="faq-answer">Buffy’s online pet store features top brands like Pedigree, Royal Canin, Whiskas, and Sheba, helping you choose high-quality, nutritious pet food online based on your pet’s needs.</span></p>
+  
+    <p><span class="faq-question">4. Are there any benefits to visiting a Buffy pet shop in person?</span><br />
+      <span class="faq-answer">Yes, visiting our pet store lets you explore products firsthand, attend in-store events, get expert advice, and access services like vet consultations and pet spa treatments.</span></p>
+  
+    <p><span class="faq-question">5. How do I find the nearest Buffy pet store to me?</span><br />
+      <span class="faq-answer">You can locate the nearest Buffy pet store easily by using our store locator on the Buffy website or contacting our customer support.</span></p>
+  </div>
+
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQ s</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Track your order</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Service</h3>
+      <ul>
+        <li><a href="#">Pet Grooming</a></li>
+        <li><a href="#">Vet Consultation</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Happy Pets</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column gettouch">
+      <h3>Get in Touch for Offers</h3>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your mail id" required />
+        <button type="submit">Submit</button>
+      </form>
+      <p class="contact-email">Reach us : <strong>support@buffy.com</strong></p>
+      <p class="footer-note">
+        Join our Zigly community and be the first to know about exciting updates, services, and expert advice on caring for your furry friends
+      </p>
+      <div class="social-icons">
+        <h3>Connect With Us</h3>
+        <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="policy-box">
+      <img src="images/freeship.jpg" alt="Shipping" />
+      <div>
+        <strong>Free Shipping</strong>
+        <p>on order all above <br>700</p>
+      </div>
+    </div>
+    <div class="policy-box">
+      <img src="images/easyreturn.png" alt="Return" />
+      <div>
+        <strong>Easy Return <br> Policy</strong>
+      </div>
+    </div>
+  </div>
+</footer>
+</section>
+
+
+
+
+</body>
+</html>
